@@ -11,9 +11,9 @@ Spectral simulations and automated analysis of experimental spectra: XAS · XRS 
 
 ---
 
-MuchXs is a free platform for simulating and fitting core-level X-ray spectra of transition-metal and rare-earth compounds with charge-transfer multiplet theory. A single Hamiltonian and one parameter set produce every spectrum, so XAS, XRS, PES, XES, RPES and RIXS can be fitted to experiment together and give a consistent description of the electronic ground state.
+MuchXs is a free platform for simulating and fitting core-level X-ray spectra of transition-metal, rare-earth and actinide compounds with charge-transfer multiplet theory. A single Hamiltonian and one parameter set produce every spectrum, so XAS, XRS, PES, XES, RPES and RIXS can be fitted to experiment together and give a consistent description of the electronic ground state.
 
-MuchXs is designed and developed by Dr. Qijun Che (SLAC National Accelerator Laboratory, Stanford University; ORCID [0009-0008-5805-7727](https://orcid.org/0009-0008-5805-7727)).
+MuchXs is designed and developed by Dr. Qijun Che (SLAC National Accelerator Laboratory, Stanford University; ORCID [0009-0008-5805-7727](https://orcid.org/0009-0008-5805-7727)). It is a long-term personal hobby project, developed independently of the author's main research work.
 
 ## Use MuchXs
 
@@ -27,9 +27,9 @@ Desktop packages for macOS (Apple Silicon) and Windows will be published under [
 
 | | |
 |---|---|
-| **Elements** | 3d transition metals (Sc–Zn), 4d transition metals (Y–Cd), rare earths (La–Lu), in any valence with an open valence shell |
+| **Elements** | 3d transition metals (Sc–Zn), 4d transition metals (Y–Cd), 5d transition metals (Hf–Hg), rare earths (La–Lu), actinides (Ac–Cf), in any valence with an open valence shell |
 | **Spectroscopies** | XAS, X-ray Raman (XRS), core and valence photoemission (PES), X-ray emission (XES), resonant photoemission (RPES), resonant inelastic X-ray scattering (RIXS) |
-| **Edges** | e.g. L₂,₃ and M₂,₃ (3d and 4d), M₄,₅ and N₄,₅ (4f) |
+| **Edges** | e.g. L₂,₃ and M₂,₃ (3d, 4d and 5d), M₄,₅ and N₄,₅ (4f), M₄,₅, N₄,₅ and O₄,₅ (5f) |
 | **Hamiltonian** | full atomic multiplets (Slater integrals Fᵏ, Gᵏ scaled from Hartree–Fock); spin–orbit coupling of core and valence shells; crystal field (10Dq, Ds, Dt for d; B⁴₀, B⁶₀ for f); charge transfer (Δ, U<sub>vv</sub>, U<sub>cv</sub>, hybridisation V); temperature (Boltzmann average over low-lying states) |
 | **Configurations** | ground state vⁿ + vⁿ⁺¹L + vⁿ⁺²L² + …, with a user-chosen number of ligand-hole configurations (0 = atomic limit) |
 | **Analysis** | comparison with a curated database of experimental spectra or with the user's own data; fitting of energy shift and broadening; digitising of published figures; Tanabe–Sugano diagrams |

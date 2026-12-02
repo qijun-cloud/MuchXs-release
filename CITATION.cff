@@ -4,7 +4,7 @@ type: software
 title: "MuchXs: charge-transfer multiplet theory for X-ray spectroscopy"
 abstract: >-
   Platform for simulating and fitting XAS, XRS, PES, XES, RPES and RIXS of
-  3d, 4d and rare-earth ions with charge-transfer multiplet theory, using one
+  3d, 4d, 5d, rare-earth and actinide ions with charge-transfer multiplet theory, using one
   Hamiltonian and parameter set for all spectroscopies.
 authors:
   - family-names: Che
